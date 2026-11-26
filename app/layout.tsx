@@ -1,0 +1,4 @@
+// @ts-expect-error Next.js processes this global stylesheet import at build time.
+import './globals.css';import type {Metadata} from 'next';import {Shell} from '@/components/Shell';
+export const metadata:Metadata={title:{default:'Lots of Latte — LOL | Coffee & moments in Lucknow',template:'%s | Lots of Latte'},description:'Explore a café concept for Lots of Latte in Gomti Nagar, Lucknow. Coffee, chai and a cinematic 3D experience.',openGraph:{images:['/images/cold.webp']}};
+export default function Layout({children}:{children:React.ReactNode}){return <html lang="en"><head><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet"/></head><body><Shell>{children}</Shell></body></html>}

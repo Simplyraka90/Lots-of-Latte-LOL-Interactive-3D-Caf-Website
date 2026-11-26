@@ -1,0 +1,2 @@
+import Link from 'next/link';import {Intro,MenuGrid,Photo,Reviews,Location,Gallery,Inquiry} from '@/components/Content';import {Configurator} from '@/components/Experience';
+export const metadata={title:'Visit us'};export default function Page(){return <section className="section page"><Intro tag={'Visit us'} title={'See you in Gomti Nagar.'}>{'Lots of Latte — LOL, Lucknow.'}</Intro><Location/><Inquiry kind="Contact"/></section>}

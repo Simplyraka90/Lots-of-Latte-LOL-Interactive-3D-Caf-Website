@@ -1,0 +1,2 @@
+import Link from 'next/link';import {Intro,MenuGrid,Photo,Reviews,Location,Gallery,Inquiry} from '@/components/Content';import {Configurator} from '@/components/Experience';
+export const metadata={title:'Table inquiry'};export default function Page(){return <section className="section page"><Intro tag={'Table inquiry'} title={'Make time for coffee.'}>{'Send a demo reservation inquiry. Availability is not confirmed.'}</Intro><Inquiry kind="Reservation"/></section>}

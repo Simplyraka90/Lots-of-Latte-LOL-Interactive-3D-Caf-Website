@@ -1,0 +1,2 @@
+import Link from 'next/link';import {Intro,MenuGrid,Photo,Reviews,Location,Gallery,Inquiry} from '@/components/Content';import {Configurator} from '@/components/Experience';
+export const metadata={title:'Menu'};export default function Page(){return <section className="section page"><Intro tag={'Menu'} title={'Find your favourite sip.'}>{'Guest favourites and clearly marked menu concepts. Official menu prices are not yet supplied.'}</Intro><MenuGrid/></section>}

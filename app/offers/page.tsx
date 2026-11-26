@@ -1,0 +1,2 @@
+import Link from 'next/link';import {Intro,MenuGrid,Photo,Reviews,Location,Gallery,Inquiry} from '@/components/Content';import {Configurator} from '@/components/Experience';
+export const metadata={title:'Offers'};export default function Page(){return <section className="section page"><Intro tag={'Offers'} title={'Something special, someday.'}>{'No confirmed offers or events have been provided.'}</Intro><Link className="btn" href="/menu">Explore menu</Link></section>}

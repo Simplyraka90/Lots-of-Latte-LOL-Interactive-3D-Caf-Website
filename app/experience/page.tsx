@@ -1,0 +1,2 @@
+import Link from 'next/link';import {Intro,MenuGrid,Photo,Reviews,Location,Gallery,Inquiry} from '@/components/Content';import {Configurator} from '@/components/Experience';
+export const metadata={title:'3D experience'};export default function Page(){return <section className="section page"><Intro tag={'3D experience'} title={'The coffee motion lab.'}>{'Explore a real 3D illustrative beverage model.'}</Intro><Configurator/></section>}

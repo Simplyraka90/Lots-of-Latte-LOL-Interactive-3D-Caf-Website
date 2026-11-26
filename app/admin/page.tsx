@@ -1,0 +1,1 @@
+import {Admin} from '@/components/Content';export const metadata={title:'Demo admin',robots:{index:false,follow:false}};export default function Page(){return <Admin/>}

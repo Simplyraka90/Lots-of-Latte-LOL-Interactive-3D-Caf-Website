@@ -1,0 +1,2 @@
+import Link from 'next/link';import {Intro,MenuGrid,Photo,Reviews,Location,Gallery,Inquiry} from '@/components/Content';import {Configurator} from '@/components/Experience';
+export const metadata={title:'Takeaway'};export default function Page(){return <section className="section page"><Intro tag={'Takeaway'} title={'Take a little happiness home.'}>{'Choose items for a demonstration pickup request. No delivery or payment.'}</Intro><Inquiry kind="Takeaway"/></section>}

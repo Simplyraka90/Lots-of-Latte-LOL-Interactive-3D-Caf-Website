@@ -1,0 +1,2 @@
+import Link from 'next/link';import {Intro,MenuGrid,Photo,Reviews,Location,Gallery,Inquiry} from '@/components/Content';import {Configurator} from '@/components/Experience';
+export const metadata={title:'Reviews'};export default function Page(){return <section className="section page"><Intro tag={'Reviews'} title={'Loved by guests.'}>{'Based on the provided listing snapshot; current ratings may differ.'}</Intro><Reviews/></section>}

@@ -1,0 +1,2 @@
+import Link from 'next/link';import {Intro,MenuGrid,Photo,Reviews,Location,Gallery,Inquiry} from '@/components/Content';import {Configurator} from '@/components/Experience';
+export const metadata={title:'Gallery'};export default function Page(){return <section className="section page"><Intro tag={'Gallery'} title={'Little moments, beautifully framed.'}>{'All images shown here are AI-generated café concepts, not photographs of the real premises.'}</Intro><Gallery/></section>}

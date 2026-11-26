@@ -1,0 +1,2 @@
+import Link from 'next/link';import {Intro,MenuGrid,Photo,Reviews,Location,Gallery,Inquiry} from '@/components/Content';import {Configurator} from '@/components/Experience';
+export const metadata={title:'Terms'};export default function Page(){return <section className="section page"><Intro tag={'Terms'} title={'Website concept terms.'}>{'No real orders, reservations or payments are processed. Images, recipes and unconfirmed items are illustrative. Confirm actual menu, hours and availability with the café.'}</Intro><Link href="/contact">Find café location</Link></section>}
